@@ -64,7 +64,7 @@ section {
     padding: 90px 20px;
     max-width: 900px;
     margin: 0 auto;
-    min-height: 85vh;
+    min-height: 40px;
     scroll-margin-top: var(--altura-header);
 }
 
