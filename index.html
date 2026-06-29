@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <!-- Garante que a página se adapte a telas de celular/tablet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Lucas Fabiano</title>
+
+    <!-- Folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho com menu de navegação por âncoras (links internos) -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <!-- Seção: apresentação pessoal -->
+        <section id="sobre">
+            <h1>Sobre mim</h1>
+            <p>Olá, meu nome é Lucas Fabiano e sou estudante de Análise e Desenvolvimento de Sistemas. Gosto muito de tecnologia, e no meu tempo livre, sou apaixonado por games, especialmente Ghost of Tsushima. Além disso, adoro cinema e sempre procuro explorar novas histórias e referências. Tenho curiosidade em aprender cada vez mais, tanto nos estudos quanto nas minhas paixões pessoais.</p>
+        </section>
+
+        <!-- Seção: formação acadêmica e cursos -->
+        <section id="formacao">
+            <h2>Formação</h2>
+            <ul>
+                <li><strong>Graduação:</strong> Cursando Análise e Desenvolvimento de Sistemas</li>
+                <li><strong>Bootcamp de Lógica de Programação - Santander:</strong> Iniciado em novembro de 2025</li>
+                <li><strong>Idiomas:</strong> Português (Nativo), Inglês (Intermediário)</li>
+            </ul>
+        </section>
+
+        <!-- Seção: projetos do portfólio (a preencher com cards de projetos) -->
+        <section id="portfolio">
+            <h2>Projetos</h2>
+            <p>Abaixo estão alguns dos meus principais projetos práticos desenvolvidos:</p>
+            <ul>
+                <li>
+                    <strong>Conversor de Moedas:</strong> 
+                    Aplicação desenvolvida para realizar a conversão de valores entre diferentes moedas.
+                    <a href="https://github.com/KIKOUK4/conversor-de-moedas" target="_blank">Ver projeto</a>
+                </li>
+                
+                <li>
+                    <strong>Calculadora:</strong> 
+                    Projeto prático de uma calculadora funcional criada para realizar operações matemáticas e fixar a lógica de programação.
+                    <a href="https://github.com/KIKOUK4/projetoCalculadora" target="_blank">Ver projeto</a>
+                </li>
+            </ul>
+        </section>  
+
+        <!-- Seção: formulário de contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Ficou interessado no meu trabalho? Me mande uma mensagem!</p>
+
+            <!-- O envio é tratado via JavaScript (script.js), sem reload de página -->
+            <form id="clienteContato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu email">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." rows="4"></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé com informações de direitos autorais -->
+    <footer>
+        <p>&copy; 2026 Lucas Fabiano. Todos os direitos reservados.</p> 
+    </footer>
+
+    <!-- Script com a lógica de validação e envio do formulário -->
+    <script src="script.js"></script>
+</body>
+</html>
